@@ -1,0 +1,19 @@
+.ai-panel { spacing: 4px; }
+.ai-details { width: 335px; spacing: 6px; }
+.ai-title { font-weight: bold; }
+.ai-group { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(128,128,128,0.35); }
+.ai-window { margin-top: 6px; }
+.ai-caption { font-size: 0.88em; }
+.ai-track { background-color: rgba(128,128,128,0.32); }
+.ai-track, .ai-fill { height: 6px; border-radius: 3px; }
+.ai-good { color: #57e389; }
+.ai-warning { color: #ff9f35; }
+.ai-critical { color: #ff6268; }
+.ai-stale { color: #aaaaaa; }
+.ai-fill.ai-good { background-color: #57e389; }
+.ai-fill.ai-warning { background-color: #ff9f35; }
+.ai-fill.ai-critical { background-color: #ff6268; }
+.ai-fill.ai-stale { background-color: #aaaaaa; }
+.ai-scroll { max-height: 390px; }
+.ai-updated { margin-top: 6px; }
+.ai-refresh { padding: 5px 9px; }

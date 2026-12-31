@@ -1,0 +1,23 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-ai-usage" path="/org/gnome/shell/extensions/gnome-ai-usage/">
+    <key name="interval" type="i">
+      <range min="1" max="1440"/>
+      <default>5</default>
+      <summary>Refresh interval in minutes</summary>
+    </key>
+    <key name="warning" type="i">
+      <range min="1" max="99"/>
+      <default>50</default>
+      <summary>Orange at or below this percentage</summary>
+    </key>
+    <key name="critical" type="i">
+      <range min="0" max="98"/>
+      <default>20</default>
+      <summary>Red at or below this percentage</summary>
+    </key>
+    <key name="notifications" type="b">
+      <default>true</default>
+      <summary>Notify when remaining usage drops below the red threshold</summary>
+    </key>
+  </schema>
+</schemalist>

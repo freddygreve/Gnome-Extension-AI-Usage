@@ -1,0 +1,17 @@
+{
+  "name": "AI Usage",
+  "description": "Show remaining Codex and GitHub Copilot usage limits and reset times in the GNOME top bar.",
+  "uuid": "gnome-ai-usage@freddygreve.com",
+  "shell-version": [
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.gnome-ai-usage",
+  "gettext-domain": "gnome-ai-usage",
+  "url": "https://github.com/freddygreve/Gnome-Extension-AI-Usage",
+  "version": 4,
+  "version-name": "1.0.3",
+  "donations": {
+    "buymeacoffee": "freddygreve",
+    "github": "freddygreve"
+  }
+}
